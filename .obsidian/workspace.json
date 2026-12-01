@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "9d0ffa713097bfed",
+    "type": "split",
+    "children": [
+      {
+        "id": "02a7fdb07c042540",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2f50e9884bf7a0a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "串口/收发不定长数据.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "收发不定长数据"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d82e57a6988a86f7",
+    "type": "split",
+    "children": [
+      {
+        "id": "898890cc5aa54098",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d79676d811576768",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "433c117b7652b3f9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "d87bef1fb2fc1a4c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9629863faa2dffde",
+    "type": "split",
+    "children": [
+      {
+        "id": "824a05a7cfb60b55",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5cecbc686017ff18",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "冯诺依曼架构和哈佛架构.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "7d5280bd825ba983",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "STM32介绍.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "b6133bb7152a58dd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "9881fcae790700fe",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "1c6fe655a9e9b261",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "STM32介绍.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
+    }
+  },
+  "active": "2f50e9884bf7a0a5",
+  "lastOpenFiles": [
+    "STM32_Notes",
+    "串口/串口的中断模式.md",
+    "串口/收发不定长数据.md",
+    "IDLE2.png",
+    "IDLE1.png",
+    "串口/初识串口、串口的轮询模式.md",
+    "串口/串口的DMA模式.md",
+    "串口/串行通信是什么.md",
+    "串口/串口是什么.md",
+    "DMA1.png",
+    "GPIO/GPIO内部.md",
+    "DMA2.png",
+    "Picture/弱定义.png",
+    "Picture/启用串口中断.png",
+    "Picture/DR.png",
+    "引脚定义图.md",
+    "Picture/轮询模式.png",
+    "Picture/串口指挥小灯.png",
+    "Picture/串口轮询.png",
+    "前置知识/RCC.md",
+    "前置知识/Keil5 MDK.md",
+    "前置知识/双工.md",
+    "前置知识/时序.md",
+    "GPIO/点灯.md",
+    "中断/中断.md",
+    "串口",
+    "GPIO/按键.md",
+    "中断",
+    "GPIO/GPIO输入输出.md",
+    "GPIO/芯片引脚定义.md",
+    "GPIO",
+    "前置知识/上拉电路和下拉电路.md",
+    "手册/STM32F10xxx参考手册中文.pdf",
+    "前置知识/STM32介绍.md",
+    "前置知识/冯诺依曼架构和哈佛架构.md",
+    "前置知识/前置知识的前置知识.md",
+    "前置知识/什么是最小系统板.md",
+    "前置知识",
+    "Picture",
+    "!STM32F103C8T6参数.png.md"
+  ]
+}
