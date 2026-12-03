@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "7005dd7e194c728e",
+        "id": "c250dbbdc705f17e",
         "type": "tabs",
         "children": [
           {
-            "id": "9e2c3512e91bf69a",
+            "id": "c18329e49bbc1f38",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "什么是I2C通信.md",
+                "file": "时钟树与时钟源/时钟树与时钟源.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "什么是I2C通信"
+              "title": "时钟树与时钟源"
             }
           }
         ]
@@ -189,10 +189,16 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "9e2c3512e91bf69a",
+  "active": "c18329e49bbc1f38",
   "lastOpenFiles": [
+    "引脚定义图.md",
+    "Picture/时钟树.png",
+    "Picture/时钟树 1.png",
+    "时钟树与时钟源/时钟树与时钟源.md",
+    "时钟树与时钟源/时钟频率与分频.md",
+    "I2C/什么是I2C通信（施工中）.md",
+    "时钟树与时钟源",
     "前置知识/总线.md",
-    "什么是I2C通信.md",
     "前置知识/双工.md",
     "前置知识/前置知识的前置知识.md",
     "串口/串行通信是什么.md",
@@ -213,9 +219,6 @@
     "GPIO/GPIO内部.md",
     "Picture/弱定义.png",
     "Picture/启用串口中断.png",
-    "Picture/DR.png",
-    "引脚定义图.md",
-    "Picture/轮询模式.png",
     "前置知识/RCC.md",
     "前置知识/Keil5 MDK.md",
     "前置知识/时序.md",
@@ -230,10 +233,7 @@
     "前置知识/上拉电路和下拉电路.md",
     "手册/STM32F10xxx参考手册中文.pdf",
     "前置知识/STM32介绍.md",
-    "前置知识/冯诺依曼架构和哈佛架构.md",
-    "前置知识/什么是最小系统板.md",
     "前置知识",
-    "Picture",
-    "!STM32F103C8T6参数.png.md"
+    "Picture"
   ]
 }
